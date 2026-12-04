@@ -1,0 +1,284 @@
+/* =================================
+   HELP & SUPPORT DASHBOARD LAYOUT
+================================= */
+
+.help-dashboard {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: #f1f3f5;
+  box-sizing: border-box;
+}
+
+/* Sidebar */
+.help-dashboard > *:first-child {
+  flex: 0 0 220px;
+  width: 220px;
+  min-width: 220px;
+  height: 100vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+/* Right Side */
+.help-main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  height: 100vh;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Header */
+.help-main > :first-child {
+  flex-shrink: 0;
+  width: 100%;
+}
+
+/* =================================
+   CONTENT AREA
+================================= */
+
+.help-content {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  padding: 22px 24px;
+  overflow-y: auto;
+  background: #f1f3f5;
+  box-sizing: border-box;
+}
+
+/* Main Outer Box */
+.help-box {
+  width: 100%;
+  max-width: 1200px;
+  min-height: 0;
+  margin: 0 auto;
+  padding: 28px 30px;
+  background: #fbfaff;
+  border: 2px solid #d9eeee;
+  border-top: 4px solid #7bd6cd;
+  border-radius: 20px;
+  box-sizing: border-box;
+  box-shadow: 0 2px 5px rgba(19, 44, 115, 0.04);
+}
+
+/* =================================
+   MAIN HEADING
+================================= */
+
+.help-box > h2 {
+  margin: 0 0 22px;
+  color: #171717;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* =================================
+   SECTION HEADINGS
+================================= */
+
+.faq-title,
+.contact-title {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 0 0 17px;
+  color: #171717;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.faq-question-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  color: #69c9c3;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+/* Icons */
+.help-icon {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: #69c9c3;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.phone-icon {
+  fill: #69c9c3;
+  stroke: #69c9c3;
+}
+
+/* =================================
+   FAQ CARDS
+================================= */
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  width: 100%;
+}
+
+.faq-item {
+  display: block;
+  width: 100%;
+  padding: 16px 18px;
+  background: #f1f3f5;
+  border: 1px solid #b9e5e2;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+/* FAQ Question */
+.faq-item h4 {
+  margin: 0 0 8px;
+  color: #171717;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* FAQ Answer */
+.faq-item p {
+  margin: 0;
+  color: #333333;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+/* =================================
+   CONTACT SUPPORT
+================================= */
+
+.contact-section {
+  width: 100%;
+  margin-top: 26px;
+}
+
+.contact-title {
+  margin-bottom: 14px;
+}
+
+.contact-section p {
+  margin: 0;
+  color: #333333;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* =================================
+   LAPTOP / MEDIUM SCREEN
+================================= */
+
+@media (max-width: 1000px) {
+  .help-content {
+    padding: 18px;
+  }
+
+  .help-box {
+    padding: 24px;
+  }
+
+  .help-box > h2 {
+    font-size: 22px;
+  }
+
+  .faq-title,
+  .contact-title {
+    font-size: 16px;
+  }
+
+  .faq-item h4 {
+    font-size: 13px;
+  }
+
+  .faq-item p,
+  .contact-section p {
+    font-size: 12px;
+  }
+}
+
+/* =================================
+   SMALL SCREEN
+================================= */
+
+@media (max-width: 768px) {
+  .help-dashboard > *:first-child {
+    flex-basis: 150px;
+    width: 150px;
+    min-width: 150px;
+  }
+
+  .help-content {
+    padding: 12px;
+  }
+
+  .help-box {
+    padding: 20px 16px;
+    border-radius: 15px;
+  }
+
+  .help-box > h2 {
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+
+  .faq-title,
+  .contact-title {
+    gap: 8px;
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+
+  .help-icon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .faq-list {
+    gap: 10px;
+  }
+
+  .faq-item {
+    padding: 12px;
+  }
+
+  .faq-item h4 {
+    font-size: 12px;
+    margin-bottom: 6px;
+  }
+
+  .faq-item p,
+  .contact-section p {
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .contact-section {
+    margin-top: 20px;
+  }
+}

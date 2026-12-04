@@ -1,0 +1,10 @@
+[33m8543853[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m HEAD@{0}: checkout: moving from landing to master
+[33mc6cb359[m[33m ([m[1;35mrefs/stash[m[33m)[m refs/stash@{0}: WIP on landing: 374f1e0 added Navbar
+[33m374f1e0[m HEAD@{1}: reset: moving to HEAD
+[33m374f1e0[m HEAD@{2}: reset: moving to HEAD
+[33m20d9a58[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m refs/remotes/origin/HEAD@{0}: fetch
+[33m20d9a58[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m refs/remotes/origin/main@{0}: fetch origin: storing head
+[33m374f1e0[m HEAD@{3}: commit: added Navbar
+[33m8543853[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m HEAD@{4}: checkout: moving from master to landing
+[33m8543853[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m refs/heads/master@{0}: commit (initial): Initialize project using Create React App
+[33m8543853[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m HEAD@{5}: commit (initial): Initialize project using Create React App

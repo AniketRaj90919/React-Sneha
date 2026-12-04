@@ -1,0 +1,22 @@
+.custom-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    color: #000000;
+    border: 1px solid #57dcdc;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: none;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+
+.custom-button.primary-button {
+    background-color: #50c8bf;
+    color: white;
+    border: 1px solid #50c8bf;
+}

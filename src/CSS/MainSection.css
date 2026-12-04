@@ -1,0 +1,65 @@
+.main-section-dashboard {
+    width: 100%;
+    padding: 28px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+}
+
+.overview-main-card {
+    width: 85%;
+    max-width: 1100px;
+    min-height: 550px;
+
+    margin: 0 auto;
+    padding: 40px 30px;
+
+    box-sizing: border-box;
+
+    background-color: #fbfaff;
+    border: 1px solid #b9eeee;
+    border-top: 4px solid #8fdede;
+    border-radius: 18px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.welcome-section {
+    margin-bottom: 25px;
+}
+
+.welcome-section h2 {
+    color: #111;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.welcome-section p {
+    color: #444;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .main-section-dashboard {
+        padding: 15px 10px;
+    }
+
+    .overview-main-card {
+        width: 100%;
+        min-height: 480px;
+        padding: 25px 14px;
+        border-radius: 14px;
+    }
+
+    .welcome-section h2 {
+        font-size: 19px;
+    }
+
+    .welcome-section p {
+        font-size: 12px;
+    }
+}
