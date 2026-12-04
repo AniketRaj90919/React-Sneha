@@ -1,0 +1,42 @@
+.about-section {
+    width: 75%;
+    max-width: 1000px;
+    margin: 100px auto 70px;
+    text-align: center;
+}
+
+.about-section h2 {
+    color: #111;
+    font-size: 34px;
+    font-weight: 700;
+    margin: 0 0 20px;
+}
+
+.about-section > p {
+    width: 85%;
+    max-width: 800px;
+    margin: 0 auto 30px;
+
+    color: #444;
+    font-size: 15px;
+    line-height: 1.6;
+
+    text-align: left;
+}
+
+@media (max-width: 768px) {
+
+    .about-section {
+        width: 90%;
+        margin: 70px auto 50px;
+    }
+
+    .about-section h2 {
+        font-size: 28px;
+    }
+
+    .about-section > p {
+        width: 100%;
+        font-size: 14px;
+    }
+}
