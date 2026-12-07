@@ -1,0 +1,65 @@
+.footer {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #132c73;
+    color: white;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 15px;
+}
+
+.footer-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Normal Footer buttons */
+.footer-buttons .custom-button,
+.footer-buttons .custom-button:hover,
+.footer-buttons .custom-button:active,
+.footer-buttons .custom-button:focus,
+.footer-buttons .custom-button:focus-visible {
+    background-color: transparent !important;
+    color: white !important;
+    border: 1px solid #57dcdc !important;
+    padding: 9px 16px;
+    margin: 0;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: none;
+    outline: none;
+    box-shadow: none;
+}
+
+/* Sign Up button */
+.footer-buttons .custom-button.primary-button,
+.footer-buttons .custom-button.primary-button:hover,
+.footer-buttons .custom-button.primary-button:active,
+.footer-buttons .custom-button.primary-button:focus,
+.footer-buttons .custom-button.primary-button:focus-visible {
+    background-color: #57dcdc !important;
+    color: #132c73 !important;
+    border: 1px solid #57dcdc !important;
+    outline: none;
+    box-shadow: none;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 20px;
+    }
+
+    .footer-buttons {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

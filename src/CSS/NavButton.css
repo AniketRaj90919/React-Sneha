@@ -1,0 +1,29 @@
+.nav-button {
+    width: 100%;
+    display: block;
+    padding: 12px 12px;
+    margin-bottom: 7px;
+    background-color: transparent;
+    color: #333;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    text-align: left;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.nav-button.active {
+    background-color: #eff8f8;
+    border-color: #8fdede;
+    border:1px solid #b9eeee;
+    border-left: 3px solid #57dcdc;
+    color: #132c73;
+    font-weight: 600;
+}
+
+.nav-button:hover {
+    background-color: #eff8f8;
+    color: #132c73;
+}

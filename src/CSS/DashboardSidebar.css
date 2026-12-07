@@ -1,0 +1,36 @@
+.dashboard-sidebar {
+    width: 200px;
+    min-width: 200px;
+    max-width: 200px;
+    min-height: 100vh;
+    height:100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: #fbfaff;
+    border-right: 1px solid #d9eeee;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    overflow-y: auto;
+}
+
+.sidebar-section {
+    padding: 12px 8px 0;
+}
+
+.sidebar-section h5 {
+    color: #222;
+    font-size: 12px;
+    font-weight: 700;
+    margin: 0 0 7px;
+}
+
+.quick-section {
+    margin-top: 12px;
+}
+
+.account-section {
+    margin-top: auto;
+    padding-bottom: 16px;
+}

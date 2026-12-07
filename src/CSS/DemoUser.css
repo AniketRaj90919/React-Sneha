@@ -1,0 +1,35 @@
+.demo-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 22px 16px;
+    border-bottom: 1px solid #d9eeee;
+    box-sizing: border-box;
+}
+
+.user-circle {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    background-color: #132c73;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.user-info h4 {
+    margin: 0;
+    color: #111;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.user-info p {
+    margin: 5px 0 0;
+    color: #555;
+    font-size: 11px;
+}

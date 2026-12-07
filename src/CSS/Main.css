@@ -1,0 +1,102 @@
+.main-section {
+    width: 90%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 70px 0;
+    box-sizing: border-box;
+}
+
+.main-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.main-text {
+    width: 45%;
+    text-align: left;
+}
+
+.main-text h1 {
+    color: #111;
+    font-size: 36px;
+    line-height: 1.2;
+    font-weight: 700;
+    margin: 0 0 25px;
+}
+
+.main-text p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0 0 25px;
+}
+
+.main-buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 25px;
+    flex-wrap: nowrap;
+}
+
+/* I already have an account button */
+.main-buttons .custom-button:not(.primary-button) {
+    width: 250px;
+    min-height: 46px;
+    padding: 10px 14px;
+    font-size: 14px;
+    color: #000 !important;
+    white-space: nowrap;
+    box-sizing: border-box;
+}
+
+/* Hover effect remove */
+.main-buttons .custom-button:not(.primary-button):hover {
+    background-color: white !important;
+    color: #000 !important;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .main-section {
+        width: 90%;
+        padding: 50px 0;
+    }
+
+    .main-container {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .main-text {
+        width: 100%;
+        text-align: center;
+    }
+
+    .main-text h1 {
+        font-size: 30px;
+    }
+
+    .main-text p {
+        font-size: 14px;
+    }
+
+    .main-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-text h1 {
+        font-size: 26px;
+    }
+
+    .main-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
